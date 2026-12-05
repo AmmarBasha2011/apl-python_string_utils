@@ -1,0 +1,20 @@
+{
+  "name": "python_string_utils",
+  "package": "python-string-utils",
+  "version": "1.0.0",
+  "title": "مكتبة python_string_utils — مكتبة string_utils للغة APL للغة APL",
+  "description": "مكتبة string_utils للغة APL. كلمات عربية للغة APL تلف حزمة string_utils.",
+  "entry": "python_string_utils_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-string-utils"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_string_utils"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_string_utils"
+}
