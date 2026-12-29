@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة python_string_utils للغة APL
 
 مكتبة string_utils للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `string_utils`.
